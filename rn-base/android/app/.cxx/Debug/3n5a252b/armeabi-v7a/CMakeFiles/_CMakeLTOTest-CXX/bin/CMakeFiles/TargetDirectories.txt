@@ -1,0 +1,4 @@
+D:/Work/Personal/FiSmart/rn-base/android/app/.cxx/Debug/3n5a252b/armeabi-v7a/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/foo.dir
+D:/Work/Personal/FiSmart/rn-base/android/app/.cxx/Debug/3n5a252b/armeabi-v7a/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/boo.dir
+D:/Work/Personal/FiSmart/rn-base/android/app/.cxx/Debug/3n5a252b/armeabi-v7a/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/edit_cache.dir
+D:/Work/Personal/FiSmart/rn-base/android/app/.cxx/Debug/3n5a252b/armeabi-v7a/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/rebuild_cache.dir
